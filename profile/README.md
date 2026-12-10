@@ -57,3 +57,9 @@ La governance viene prima di tutto. Nessuno strumento o agente entra in azienda 
 Facciamo il primo passo, insieme. Prendiamoci 30 minuti per capire se l'AI può aiutare davvero la tua azienda.
 
 **[Prenota una call](https://metodica.ai/contatti)** · [innovation@metodica.ai](mailto:innovation@metodica.ai)
+
+## In English
+
+Metodica Srl is a Milan-based company founded by Marcello Gamberale Paoletti and Gianmaria Dalboni to improve the productivity of European SMEs with integrated AI systems: AI transformation, custom software development and WhatsApp assistants.
+
+[metodica.ai/en](https://metodica.ai/en) · [Solutions](https://metodica.ai/en/solutions) · [Method](https://metodica.ai/en/method) · [Case studies](https://metodica.ai/en/case-studies) · [About](https://metodica.ai/en/about) · [Contact](https://metodica.ai/en/contact)
