@@ -7,7 +7,7 @@
 <p align="center"><strong>AI that works where you work.</strong></p>
 
 <p align="center">Portiamo l'AI esattamente dove le persone vorrebbero usarla.<br />
-Sistemi AI su misura per l'impresa: Company Brain, sviluppo custom e assistenti WhatsApp.</p>
+Sistemi AI su misura per l'impresa: assistenti AI integrati, automazione dei processi e assistenti WhatsApp.</p>
 
 <p align="center">
   <a href="https://metodica.ai">metodica.ai</a> ·
@@ -19,11 +19,11 @@ Sistemi AI su misura per l'impresa: Company Brain, sviluppo custom e assistenti 
 
 ## Cosa facciamo
 
-**AI Transformation.** Dare una nuova forma al modo di lavorare. Guidiamo le imprese nell'adozione di soluzioni AI che aumentano le performance dei team. Integriamo dati, strumenti e processi aziendali per creare il contesto utile ad assistenti e automazioni AI perché operino secondo le regole e le aspettative di chi li usa.
+**Assistenti AI integrati.** Gli assistenti AI dell'azienda, al lavoro sui suoi sistemi. ChatGPT, Claude, Copilot o Gemini rendono di più quando conoscono l'impresa e possono agire nei suoi sistemi. Li colleghiamo a Microsoft 365, Google Workspace, ai gestionali e ai CRM, anche proprietari, e costruiamo il Company Brain: la conoscenza interrogabile, le skill e gli agenti di ogni team, che crescono con l'uso. Le persone restano al centro: decidono e controllano il lavoro degli assistenti.
 
-**Sviluppo custom.** Strumenti progettati intorno alle esigenze dell'azienda. Progettiamo e realizziamo software su misura: applicazioni e sistemi pensati per rispondere a esigenze specifiche. Integriamo strumenti e informazioni per semplificare le attività operative, rendere i flussi di lavoro più fluidi e dare continuità ai processi.
+**Automazione dei processi.** I processi propri dell'azienda, più rapidi ed efficienti. Ogni impresa ha processi che sono solo suoi: un preventivo tecnico, una pratica, un servizio per i propri clienti. Li analizziamo insieme a chi li conduce e sviluppiamo il sistema che li rende più rapidi ed efficienti, fino alla messa in produzione. L'AI è lo strumento con cui conduciamo ogni fase del progetto, dentro il sistema è usata solo dove crea valore.
 
-**Assistenti WhatsApp.** Le informazioni giuste, a portata di conversazione. Progettiamo assistenti che gestiscono richieste, recuperano informazioni e soddisfano le esigenze del cliente, direttamente nell'app che le persone usano già. Collegati a sistemi e dati aziendali, rispondono in modo affidabile e aggiornato, dove e quando serve.
+**Assistenti WhatsApp.** Le informazioni giuste, a portata di conversazione. Sulla nostra piattaforma configuriamo assistenti che gestiscono richieste, recuperano informazioni e vendono, direttamente nell'app che le persone usano già. Collegati ai sistemi e ai dati aziendali, rispondono in modo affidabile e aggiornato, dove e quando serve.
 
 ## Come lavoriamo
 
@@ -60,6 +60,6 @@ Facciamo il primo passo, insieme. Prendiamoci 30 minuti per capire se l'AI può 
 
 ## In English
 
-Metodica Srl is a Milan-based company founded by Marcello Gamberale Paoletti and Gianmaria Dalboni to improve the productivity of European SMEs with integrated AI systems: AI transformation, custom software development and WhatsApp assistants.
+Metodica Srl is a Milan-based company founded by Marcello Gamberale Paoletti and Gianmaria Dalboni to improve the productivity of European SMEs with integrated AI systems: integrated AI assistants, process automation and WhatsApp assistants.
 
 [metodica.ai/en](https://metodica.ai/en) · [Solutions](https://metodica.ai/en/solutions) · [Method](https://metodica.ai/en/method) · [Case studies](https://metodica.ai/en/case-studies) · [About](https://metodica.ai/en/about) · [Contact](https://metodica.ai/en/contact)
